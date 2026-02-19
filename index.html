@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasy Realm Multiplayer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="overlay">
+    <div class="lobby-container">
+        <div class="lobby-card">
+            <div class="glow"></div>
+            <h1>FANTASY REALM</h1>
+            <div class="divider"></div>
+            <p>Step into the multiplayer open world</p>
+            <button id="start-btn">ENTER REALM</button>
+        </div>
+    </div>
+</div>
+
+<div id="pause-overlay" style="display: none;">
+    <div class="lobby-card">
+        <h1>PAUSED</h1>
+        <button id="resume-btn">RESUME</button>
+    </div>
+</div>
+
+<div id="chat-container">
+    <div id="chat-display"></div>
+    <input type="text" id="chat-input" placeholder="Type message..." maxlength="100">
+</div>
+
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/nipplejs/0.9.1/nipplejs.min.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

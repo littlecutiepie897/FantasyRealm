@@ -1,0 +1,115 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #000;
+    font-family: 'Segoe UI', sans-serif;
+}
+/* Name Tags */
+.name-tag {
+    color: white;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: sans-serif;
+    font-size: 12px;
+    user-select: none;
+    white-space: nowrap;
+}
+
+/* Roblox Style Chat */
+#chat-container {
+    position: fixed; top: 10px; left: 10px; /* Roblox chat is usually top-left */
+    width: 300px; z-index: 1000; display: none;
+}
+#chat-display {
+    height: 180px; overflow-y: auto; 
+    display: flex; flex-direction: column;
+    padding: 5px; pointer-events: none; /* Allows clicking through the chat area */
+}
+.chat-msg {
+    background: rgba(0, 0, 0, 0.3);
+    margin: 2px 0; padding: 4px; border-radius: 3px;
+    color: white; font-size: 14px; width: fit-content;
+    text-shadow: 1px 1px 1px #000;
+}
+#chat-input {
+    width: 100%; background: rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.2);
+    color: white; padding: 8px; border-radius: 5px; outline: none;
+}
+#overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle, #1a1a2e 0%, #0f0f1a 100%);
+    display: flex; justify-content: center; align-items: center; z-index: 5000;
+}
+
+.lobby-card {
+    position: relative;
+    background: rgba(25, 25, 35, 0.9);
+    padding: 60px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    overflow: hidden;
+}
+
+.glow {
+    position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+    background: radial-gradient(circle, rgba(255,215,0,0.05) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+h1 {
+    font-family: 'Garamond', serif;
+    color: #ffd700;
+    font-size: 3.5rem;
+    margin: 0;
+    letter-spacing: 8px;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+.divider {
+    height: 2px; width: 100px; background: #ffd700; margin: 20px auto;
+}
+
+#start-btn {
+    margin-top: 20px;
+    padding: 15px 45px;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    background: transparent;
+    color: #ffd700;
+    border: 2px solid #ffd700;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#start-btn:hover {
+    background: #ffd700;
+    color: #000;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+/* Chat Styling */
+#chat-container {
+    position: fixed; bottom: 20px; left: 20px;
+    width: 300px; z-index: 1000;
+    display: none; 
+}
+
+#chat-display {
+    height: 150px; background: rgba(0, 0, 0, 0.6);
+    color: white; overflow-y: auto; padding: 10px;
+    margin-bottom: 5px; border-radius: 5px;
+    font-size: 14px; text-shadow: 1px 1px 1px black;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+#chat-input {
+    width: 100%; padding: 10px; border: none;
+    background: rgba(255, 255, 255, 0.2); color: white;
+    border-radius: 5px; outline: none;
+}
